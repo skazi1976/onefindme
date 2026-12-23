@@ -8,12 +8,16 @@ Guides and articles about finding products on AliExpress, by language. Each file
 
 ## Deutsch (de)
 
+- [Haartransplantation in der Türkei: Was Fachgesellschaften vor der Buchung raten](de/haartransplantation-in-der-t-rkei-was-fachgesellschaften-vor-der.md)
 - [So findest du jedes Produkt auf AliExpress – auch ohne das genaue Wort](de/how-to-find-any-product-on-aliexpress.md)
 
 ## English (en)
 
 - [Adding eBay to an AliExpress search engine: what the numbers said](en/adding-ebay-to-an-aliexpress-search-engine-what-the-numbers-said.md)
 - [How do I find a product on AliExpress when I don't know its exact name? — 15 real questions, answered](en/aliexpress-search-15-questions-answered.md)
+- [Can women get a hair transplant? Who is a good candidate](en/can-women-get-a-hair-transplant-who-is-a-good-candidate.md)
+- [Hair transplant or hair system? The comparison, from medical sources](en/hair-transplant-or-hair-system-the-comparison-from-medical-sources.md)
+- [Hair transplant recovery: what four clinics' aftercare sheets actually say](en/hair-transplant-recovery-what-four-clinics-aftercare-sheets-actually.md)
 - [How to Find Any Product on AliExpress — Even When You Don't Know Its Name](en/how-to-find-any-product-on-aliexpress.md)
 - [How to Find the Right Product on AliExpress When You Don't Know Its Exact Name](en/how-to-find-the-right-product-on-aliexpress-when-you-don-t-know-its.md)
 - [How to Search AliExpress by Voice — in 12 Languages](en/how-to-search-aliexpress-by-voice.md)
@@ -25,13 +29,16 @@ Guides and articles about finding products on AliExpress, by language. Each file
 - [Voice search for AliExpress in 12 languages: what I learned building it](en/voice-search-for-aliexpress-in-12-languages-what-i-learned-building-it.md)
 - [What I learned building a 12-language AI product search for AliExpress](en/what-i-learned-building-a-12-language-ai-product-search-for-aliexpress.md)
 - [What my blind brother taught me about making a shopping search engine work with VoiceOver](en/what-my-blind-brother-taught-me-about-making-a-shopping-search-engine.md)
+- [Writing a medical-adjacent buying guide without inventing a single fact](en/writing-a-medical-adjacent-buying-guide-without-inventing-a-single.md)
 
 ## Español (es)
 
 - [Cómo encontrar cualquier producto en AliExpress aunque no sepas su nombre exacto](es/how-to-find-any-product-on-aliexpress.md)
+- [Injerto capilar en Turquía: qué revisar antes de pagar, según las sociedades médicas](es/injerto-capilar-en-turqu-a-qu-revisar-antes-de-pagar-seg-n-las.md)
 
 ## Français (fr)
 
+- [Fibres capillaires, poudres et sprays : ce qu'ils cachent, et ce qu'ils ne cachent pas](fr/fibres-capillaires-poudres-et-sprays-ce-qu-ils-cachent-et-ce-qu-ils.md)
 - [Comment trouver n'importe quel produit sur AliExpress sans connaître son nom exact](fr/how-to-find-any-product-on-aliexpress.md)
 
 ## עברית (he)
